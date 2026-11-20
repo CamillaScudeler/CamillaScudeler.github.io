@@ -1,1 +1,1 @@
-Hi, welcome to my GitHub page.
+Hi, welcome to my GitHub page! I'm a Corporate Communication student.
