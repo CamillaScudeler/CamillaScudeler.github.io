@@ -2,6 +2,11 @@
 
 🎓 MA Student at the [University of Milan](https://www.unimi.it/en).
 
+<img src="assets/images/UnimiViaFestaDelPerdono.jpg" 
+     width="150" 
+     align="right" 
+     alt="My photo">
+
 ## About me
 
 I'm currently pursuing a Master's Degree in Public and Corporate Communication. I'm interested in digital communication, media and marketing.
