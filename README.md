@@ -2,7 +2,7 @@
 
 🎓 MA Student at the [University of Milan](https://www.unimi.it/en).
 
-<img src="assets/images/UnimiViaFestaDelPerdono.jpg" 
+<img src="assets/images/dipartimento-SPES.jpg" 
      width="150" 
      align="right" 
      alt="My photo">
